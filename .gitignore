@@ -1,2 +1,8 @@
 node_modules
 bip39-standalone.html
+
+# Android build outputs and signing material
+android/build/
+android/keystore/
+android/assets/
+android/qr-*.png

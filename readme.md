@@ -165,6 +165,14 @@ against itself:
   own BIP44 path, while the "BIP32 Extended Key" fields above show the key for
   the path typed in the BIP32 tab. Use the `BIP44` tab for these coins.
 
+## Android APK
+
+An offline Android 10+ (minSdk 29) APK is built from the `android/` directory:
+a WebView wrapper around the same standalone page, requesting **no permissions**.
+It keeps every coin/tab, entropy input and the QR code feature; a small
+mobile-only touch shim pins and toggles the QR panel correctly on phones.
+See `android/README.md` for build and verification details.
+
 ## Online Version
 
 https://iancoleman.io/bip39/
